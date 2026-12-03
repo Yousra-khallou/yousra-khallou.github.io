@@ -15,6 +15,14 @@ const USER_PROFILE = {
 
 const dualProjects = [
   {
+    title: "AchatClair — Automated 3-Way Matching & Multimodal AI",
+    tag: "Data Pipeline & Multimodal AI",
+    description: "Event-driven 3-way matching platform (Purchase Order × Goods Receipt × Supplier Invoice) built on a 9-service Docker stack. Orchestrated by Apache Airflow from MinIO S3 landing zones with SHA-256 idempotency, it routes documents via PyMuPDF between a Gemini Text LLM path and a 200 DPI Gemini Vision VLM path with Pydantic structured outputs. Features deterministic Decimal reconciliation rules, dual-schema PostgreSQL 16 storage (prod/bench), and a Streamlit human-in-the-loop audit UI.",
+    tech: ["Apache Airflow", "MinIO S3", "Gemini LLM & VLM", "PostgreSQL 16", "FastAPI (Pydantic)", "PyMuPDF", "Streamlit", "Docker Compose"],
+    image: "assets/projects/achatclair_architecture.png",
+    github: "https://github.com/Yousra-khallou/AchatClair"
+  },
+  {
     title: "TaaSim — Big Data Urban Mobility Platform",
     tag: "Streaming & Big Data",
     description: "End-to-end Kappa architecture optimizing taxi supply and demand in Casablanca (4M citizens). Map-matched 1.7M GPS trips onto the Casablanca OSM road network using PySpark UDFs & KD-Tree spatial indexing. Features an Apache Flink streaming pipeline (3 jobs), Spark MLlib forecasting, Cassandra/MinIO storage, and live Grafana telemetry.",
