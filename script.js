@@ -15,6 +15,14 @@ const USER_PROFILE = {
 
 const dualProjects = [
   {
+    title: "AskEService — Cloud-Native Hybrid RAG Assistant",
+    tag: "Cloud, DataOps & Hybrid RAG",
+    description: "End-to-end Cloud-Native Hybrid RAG & DataOps assistant deployed on Azure Container Apps for the ENSAH e-Service Portal. Separates incremental Airflow + MinIO Medallion Lakehouse (PyMuPDF & Gemini VLM) and PostgreSQL 16 ingestion from low-latency cloud inference (Next.js 16, FastAPI, ChromaDB + BM25, Gemini 3.5 Flash) with multilingual support (FR/AR/Darija/ES), temporal awareness, and Prometheus + Grafana LLMOps telemetry (100% Recall@5, 65/65 pytest passing).",
+    tech: ["Azure Container Apps", "Apache Airflow", "MinIO S3", "ChromaDB", "BM25 & Gemini VLM", "FastAPI", "Next.js 16", "Prometheus & Grafana", "PostgreSQL 16", "GitHub Actions"],
+    image: "assets/projects/askeservice_architecture.jpg",
+    github: "https://github.com/Yousra-khallou/AskEService"
+  },
+  {
     title: "AchatClair — Automated 3-Way Matching & Multimodal AI",
     tag: "Data Pipeline & Multimodal AI",
     description: "Event-driven 3-way matching platform (Purchase Order × Goods Receipt × Supplier Invoice) built on a 9-service Docker stack. Orchestrated by Apache Airflow from MinIO S3 landing zones with SHA-256 idempotency, it routes documents via PyMuPDF between a Gemini Text LLM path and a 200 DPI Gemini Vision VLM path with Pydantic structured outputs. Features deterministic Decimal reconciliation rules, dual-schema PostgreSQL 16 storage (prod/bench), and a Streamlit human-in-the-loop audit UI.",
