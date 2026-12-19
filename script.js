@@ -15,6 +15,14 @@ const USER_PROFILE = {
 
 const dualProjects = [
   {
+    title: "Territoires oubliés — Datathon Data-Territoires 2026",
+    tag: "Datathon Data-Territoires · GeoData & ML",
+    description: "Built for the Datathon Data-Territoires 2026 (HCP & FST Tanger) to map rural access to schools and healthcare across 36 communes in Al Hoceïma province. Cross-referenced HCP RGPH 2024 census & data.gov.ma registries with OpenStreetMap road networks and WorldPop 100m grids using multi-target Dijkstra routing (identifying ~180k residents >45 min walk from a school), composite priority scoring validated across 36 sensitivity scenarios, K-means vulnerability clustering, and an 8-tab Streamlit What-If simulator (30 pytest & GitHub Actions CI).",
+    tech: ["Python", "GeoPandas & OSMnx", "Dijkstra Routing", "K-Means Clustering", "Streamlit", "HCP 2024 & WorldPop", "pytest", "GitHub Actions"],
+    image: "assets/projects/architecture_territoires_oublies.jpg",
+    github: "https://github.com/Yousra-khallou/territoires-oublies"
+  },
+  {
     title: "AskEService — Cloud-Native Hybrid RAG Assistant",
     tag: "Cloud, DataOps & Hybrid RAG",
     description: "End-to-end Cloud-Native Hybrid RAG & DataOps assistant deployed on Azure Container Apps for the ENSAH e-Service Portal. Separates incremental Airflow + MinIO Medallion Lakehouse (PyMuPDF & Gemini VLM) and PostgreSQL 16 ingestion from low-latency cloud inference (Next.js 16, FastAPI, ChromaDB + BM25, Gemini 3.5 Flash) with multilingual support (FR/AR/Darija/ES), temporal awareness, and Prometheus + Grafana LLMOps telemetry (100% Recall@5, 65/65 pytest passing).",
